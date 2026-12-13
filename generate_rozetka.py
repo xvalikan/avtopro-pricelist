@@ -16,7 +16,13 @@
 
 Файл призначений ТІЛЬКИ для оновлення цін і залишків (Pricecreator:
 XML → Імпорт → «оновити статус, ціни и кількість» і XML → Автооновлення).
-Нові картки з нього не створюються: у ньому немає описів і фото.
+У ньому немає описів і фото, тому створювати з нього нові картки не можна.
+
+УВАГА. XML → Імпорт у Pricecreator створює порожню картку для кожного offer,
+якого ще немає в кабінеті, а назву й опис потім через XML уже не змінити.
+Тому у файл ідуть лише товари, які вже є в Pricecreator. Нові картки Prom
+(їх Prom ID починається з "rec") пропускаються, доки їх не додано на Rozetka
+з повним описом. Після цього приберіть "rec" із SKIP_ID_PREFIXES.
 
 Запобіжники:
   - файл переписується, лише коли змінилися ціни або залишки
@@ -48,7 +54,7 @@ try:
 except Exception:  # дуже старий Python або немає tzdata
     KYIV = None
 
-SCRIPT_VERSION = "2026-12-13.1"
+SCRIPT_VERSION = "2026-12-13.2"
 
 AIRTABLE_TOKEN = os.environ.get("AIRTABLE_TOKEN", "")
 AIRTABLE_BASE_ID = "appTBCTC4YhAW69K2"
@@ -63,6 +69,10 @@ FIELD_CODE = "fldQqKlxEwVC9IYaz"
 FIELD_BRAND = "fldSKZKJY5VmVbrNR"
 
 ROZETKA_MARKUP = 1.25
+
+# Prom ID з такими початками у файл не йдуть: цих товарів ще немає в Pricecreator.
+# "rec" = нові картки Prom (грудень 2026). Див. УВАГА в описі вгорі.
+SKIP_ID_PREFIXES = ("rec",)
 
 OUTPUT_FILE = "rozetka.xml"
 MIN_KEEP_RATIO = 0.7          # запобіжник: частка товарів від попереднього файлу
@@ -156,7 +166,8 @@ def record_fields(rec):
 def build_offers(records):
     """Повертає (offers, stats). offers відсортовані за id."""
     offers = {}
-    stats = {"no_prom_id": 0, "no_product": 0, "no_price": [], "bad_id": [], "duplicate": []}
+    stats = {"no_prom_id": 0, "no_product": 0, "not_on_rozetka": 0,
+             "no_price": [], "bad_id": [], "duplicate": []}
     for rec in records:
         f = record_fields(rec)
         prom_id = str(f.get(FIELD_PROM_ID) or "").strip()
@@ -165,6 +176,9 @@ def build_offers(records):
             continue
         if not f.get(FIELD_PRODUCT):
             stats["no_product"] += 1
+            continue
+        if prom_id.startswith(SKIP_ID_PREFIXES):
+            stats["not_on_rozetka"] += 1
             continue
         code = str(f.get(FIELD_CODE) or "").strip()
         if not re.fullmatch(r"[A-Za-z0-9]+", prom_id):
@@ -260,6 +274,7 @@ def main():
     in_stock = sum(1 for o in offers if o["available"])
     print(f"  Товарів у файлі: {len(offers)} (в наявності {in_stock}, немає {len(offers) - in_stock})")
     print(f"  Пропущено без Prom ID: {stats['no_prom_id']}, без Product: {stats['no_product']}")
+    print(f"  Пропущено нових карток Prom, яких ще немає на Rozetka: {stats['not_on_rozetka']}")
     for label, key in (("без ціни", "no_price"), ("ID не з латиниці й цифр", "bad_id"),
                        ("повторний Prom ID (узято останній)", "duplicate")):
         if stats[key]:
