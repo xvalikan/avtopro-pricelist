@@ -1,0 +1,38 @@
+name: Rozetka Price Sync
+
+on:
+  schedule:
+    # щогодини на 23-й хвилині, щоб не збігатися з Prom.ua Price Sync (він стартує на :00)
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rozetka-sync
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deps
+        run: pip install requests
+      - name: Generate Rozetka price file
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN_avtopro }}
+        run: python generate_rozetka.py
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add rozetka.xml
+          git diff --staged --quiet && echo "Змін немає" && exit 0
+          git commit -m "Update Rozetka price file"
+          git pull --rebase --autostash
+          git push
