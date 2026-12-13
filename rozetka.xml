@@ -1,0 +1,1763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Тільки ціни й залишки для автооновлення в Pricecreator. Генерує generate_rozetka.py -->
+<yml_catalog date="2026-12-13 22:26">
+<shop>
+<name>Mopar Market</name>
+<company>ФОП Цимбалюк Валентин Ігорович</company>
+<url>https://moparmarket.com.ua/</url>
+<currencies><currency id="UAH" rate="1"/></currencies>
+<categories><category id="1">Автозапчастини</category></categories>
+<offers>
+<offer id="103063638" available="true">
+<price>9000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68596318AB</name>
+</offer>
+<offer id="103811625" available="true">
+<price>12825</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68105583AB</name>
+</offer>
+<offer id="103811930" available="false">
+<price>14750</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>DORMAN 926959</name>
+</offer>
+<offer id="103811963" available="true">
+<price>9500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 5048119AC</name>
+</offer>
+<offer id="104754212" available="true">
+<price>6763</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CSF 3760</name>
+</offer>
+<offer id="105457812" available="true">
+<price>3800</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>POWER STOP 171498</name>
+</offer>
+<offer id="105458166" available="true">
+<price>3088</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>POWER STOP 171640A</name>
+</offer>
+<offer id="105475114" available="true">
+<price>3088</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>POWER STOP 171734</name>
+</offer>
+<offer id="105475156" available="true">
+<price>3488</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>POWER STOP 171843</name>
+</offer>
+<offer id="105479556" available="true">
+<price>4188</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>POWER STOP 171904A</name>
+</offer>
+<offer id="105564647" available="true">
+<price>5338</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>POWER STOP Z231904</name>
+</offer>
+<offer id="105564660" available="true">
+<price>4850</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>POWER STOP Z231904A</name>
+</offer>
+<offer id="105564663" available="false">
+<price>3200</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>WAGNER OEX1498</name>
+</offer>
+<offer id="105564666" available="true">
+<price>3800</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>WAGNER ZD1455</name>
+</offer>
+<offer id="105564669" available="false">
+<price>2663</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>WAGNER ZD1498</name>
+</offer>
+<offer id="105564679" available="true">
+<price>3138</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>WAGNER ZX1629A</name>
+</offer>
+<offer id="105564781" available="false">
+<price>5625</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>WAGNER BD180433E</name>
+</offer>
+<offer id="105564830" available="false">
+<price>4625</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>WAGNER BD180435E</name>
+</offer>
+<offer id="105566108" available="false">
+<price>6525</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>WAGNER BD180436E</name>
+</offer>
+<offer id="105566520" available="false">
+<price>6888</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>WAGNER BD180753E</name>
+</offer>
+<offer id="105567319" available="false">
+<price>12463</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 68311108AE</name>
+</offer>
+<offer id="105567519" available="true">
+<price>14125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68346915AA</name>
+</offer>
+<offer id="105567673" available="false">
+<price>11875</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 05184498AN</name>
+</offer>
+<offer id="105575192" available="true">
+<price>2488</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>ANCHOR 3298TAW</name>
+</offer>
+<offer id="105576133" available="false">
+<price>8125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 52124767AE</name>
+</offer>
+<offer id="105576551" available="true">
+<price>4150</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 68029520AE</name>
+</offer>
+<offer id="105582284" available="true">
+<price>513</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>CHRYSLER 68029522AC</name>
+</offer>
+<offer id="105601006" available="true">
+<price>1625</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68029646AE</name>
+</offer>
+<offer id="105601012" available="true">
+<price>6788</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68110244AE</name>
+</offer>
+<offer id="105601423" available="true">
+<price>7875</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68252518AA</name>
+</offer>
+<offer id="105601670" available="true">
+<price>8075</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>TRAKMOTIVE CH8252</name>
+</offer>
+<offer id="105601859" available="true">
+<price>8075</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>TRAKMOTIVE CH8253</name>
+</offer>
+<offer id="105602580" available="true">
+<price>11463</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>TRAKMOTIVE CH8299</name>
+</offer>
+<offer id="105602703" available="false">
+<price>17450</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>TRAKMOTIVE CH8352</name>
+</offer>
+<offer id="105608341" available="true">
+<price>11100</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>TRAKMOTIVE CH8363</name>
+</offer>
+<offer id="105609265" available="false">
+<price>14250</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>TRAKMOTIVE CH8365</name>
+</offer>
+<offer id="105609303" available="false">
+<price>10213</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>TRAKMOTIVE CH8373</name>
+</offer>
+<offer id="105609346" available="true">
+<price>15575</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>TRAKMOTIVE CH8374</name>
+</offer>
+<offer id="105623195" available="true">
+<price>17100</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>TRAKMOTIVE CH86003</name>
+</offer>
+<offer id="105638831" available="true">
+<price>3325</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>MOOG ES800972</name>
+</offer>
+<offer id="105638841" available="true">
+<price>3325</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MOOG ES800973</name>
+</offer>
+<offer id="105638852" available="true">
+<price>3500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MOOG ES801426</name>
+</offer>
+<offer id="105638855" available="false">
+<price>3500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>MOOG ES801427</name>
+</offer>
+<offer id="105638891" available="true">
+<price>1720</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MOOG EV800987</name>
+</offer>
+<offer id="105638895" available="true">
+<price>1875</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MOOG EV801494</name>
+</offer>
+<offer id="105638908" available="true">
+<price>6650</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>TIMKEN HA590419</name>
+</offer>
+<offer id="105638926" available="true">
+<price>9057</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>TIMKEN HA590551</name>
+</offer>
+<offer id="105640232" available="true">
+<price>6413</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>MOOG RK623638</name>
+</offer>
+<offer id="105643485" available="true">
+<price>6413</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MOOG RK623639</name>
+</offer>
+<offer id="105644689" available="true">
+<price>6413</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MOOG 68282328AA</name>
+</offer>
+<offer id="105645301" available="true">
+<price>4388</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 4861959AC</name>
+</offer>
+<offer id="105649152" available="true">
+<price>3438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68083202AC</name>
+</offer>
+<offer id="105653831" available="false">
+<price>4325</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 68210345AC</name>
+</offer>
+<offer id="105653989" available="true">
+<price>2663</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>STANDARD CP796</name>
+</offer>
+<offer id="105654060" available="true">
+<price>3200</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>GATES EMH920</name>
+</offer>
+<offer id="105656286" available="false">
+<price>2013</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>STANDARD LDP12</name>
+</offer>
+<offer id="105656323" available="true">
+<price>2313</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>5</stock_quantity>
+<name>STANDARD LDP13</name>
+</offer>
+<offer id="105656742" available="true">
+<price>2613</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>STANDARD V500</name>
+</offer>
+<offer id="107345312" available="true">
+<price>2250</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>DORMAN 926188</name>
+</offer>
+<offer id="107360060" available="false">
+<price>3438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 4627694AB</name>
+</offer>
+<offer id="107360584" available="false">
+<price>6725</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 5047861AC</name>
+</offer>
+<offer id="107362845" available="true">
+<price>7125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 5047897AC</name>
+</offer>
+<offer id="107362907" available="true">
+<price>4388</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 5149062AA</name>
+</offer>
+<offer id="107363365" available="false">
+<price>2500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 5184570AJ</name>
+</offer>
+<offer id="107366840" available="true">
+<price>3325</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 5184651AH</name>
+</offer>
+<offer id="107367509" available="true">
+<price>475</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>FEL-PRO 61438</name>
+</offer>
+<offer id="107368978" available="false">
+<price>500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>FEL-PRO 61679</name>
+</offer>
+<offer id="107393722" available="false">
+<price>225</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>ELRING 085690</name>
+</offer>
+<offer id="107393742" available="false">
+<price>500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>ELRING 424841</name>
+</offer>
+<offer id="107393751" available="false">
+<price>250</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>ELRING 692760</name>
+</offer>
+<offer id="107393836" available="true">
+<price>738</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 4861965AA</name>
+</offer>
+<offer id="107393861" available="false">
+<price>300</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 4893445AA</name>
+</offer>
+<offer id="107394149" available="true">
+<price>1125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>12</stock_quantity>
+<name>CHRYSLER 4893786AA</name>
+</offer>
+<offer id="107394242" available="true">
+<price>825</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>8</stock_quantity>
+<name>CHRYSLER 4893803AA</name>
+</offer>
+<offer id="107394269" available="true">
+<price>438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 4893806AB</name>
+</offer>
+<offer id="107394309" available="true">
+<price>1563</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>5</stock_quantity>
+<name>CHRYSLER 5184772AB</name>
+</offer>
+<offer id="107394347" available="true">
+<price>663</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>24</stock_quantity>
+<name>CHRYSLER 5184778AB</name>
+</offer>
+<offer id="107396355" available="true">
+<price>700</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 5184908AB</name>
+</offer>
+<offer id="107396414" available="false">
+<price>1613</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 53032763AA</name>
+</offer>
+<offer id="107397717" available="false">
+<price>1713</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 68078604AA</name>
+</offer>
+<offer id="107398110" available="false">
+<price>1100</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 68079589AA</name>
+</offer>
+<offer id="107398195" available="true">
+<price>1188</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68087340AA</name>
+</offer>
+<offer id="107398638" available="true">
+<price>763</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>7</stock_quantity>
+<name>CHRYSLER 68093232AA</name>
+</offer>
+<offer id="107399242" available="true">
+<price>1663</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>7</stock_quantity>
+<name>CHRYSLER 68214109AB</name>
+</offer>
+<offer id="107402700" available="true">
+<price>282</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>24</stock_quantity>
+<name>CHRYSLER 68217514AB</name>
+</offer>
+<offer id="107402784" available="true">
+<price>238</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>6</stock_quantity>
+<name>CHRYSLER 68232614AA</name>
+</offer>
+<offer id="107402920" available="true">
+<price>2900</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 68284904AA</name>
+</offer>
+<offer id="107403009" available="true">
+<price>3438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 68284905AA</name>
+</offer>
+<offer id="107404042" available="true">
+<price>350</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>STANDARD VG283</name>
+</offer>
+<offer id="107404151" available="true">
+<price>4363</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>MAHLE VS50657</name>
+</offer>
+<offer id="107404215" available="true">
+<price>9500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>CSF 3819</name>
+</offer>
+<offer id="107404769" available="false">
+<price>8663</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CSF 3912</name>
+</offer>
+<offer id="107404803" available="false">
+<price>7250</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CSF 10769</name>
+</offer>
+<offer id="107414202" available="false">
+<price>7438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CSF 10770</name>
+</offer>
+<offer id="107414209" available="true">
+<price>6288</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CSF 10884</name>
+</offer>
+<offer id="107414217" available="false">
+<price>7363</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>TYC 19117</name>
+</offer>
+<offer id="107414223" available="true">
+<price>6325</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>TYC 30130</name>
+</offer>
+<offer id="107414230" available="true">
+<price>738</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>18</stock_quantity>
+<name>NGK ILZKR7B11</name>
+</offer>
+<offer id="107414266" available="true">
+<price>763</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>NGK LFR5AHX</name>
+</offer>
+<offer id="107414292" available="true">
+<price>475</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>16</stock_quantity>
+<name>NGK LFR5AIX11</name>
+</offer>
+<offer id="107414323" available="true">
+<price>825</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>17</stock_quantity>
+<name>NGK 96358</name>
+</offer>
+<offer id="107414344" available="true">
+<price>650</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>NGK 94705</name>
+</offer>
+<offer id="107414375" available="true">
+<price>650</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>24</stock_quantity>
+<name>NGK 93175</name>
+</offer>
+<offer id="107414454" available="true">
+<price>763</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>9</stock_quantity>
+<name>NGK LZFR5CI11</name>
+</offer>
+<offer id="107415523" available="true">
+<price>663</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>16</stock_quantity>
+<name>NGK 97408</name>
+</offer>
+<offer id="107415723" available="true">
+<price>713</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>NGK 9723</name>
+</offer>
+<offer id="110679717" available="true">
+<price>2613</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>BOSCH 15510</name>
+</offer>
+<offer id="110679718" available="false">
+<price>1613</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>GATES 34053</name>
+</offer>
+<offer id="110679719" available="true">
+<price>1125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CONTINENTAL 49024</name>
+</offer>
+<offer id="110679721" available="true">
+<price>2138</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>NGK 49132</name>
+</offer>
+<offer id="110679723" available="false">
+<price>6350</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>MONROE 73125</name>
+</offer>
+<offer id="110679724" available="true">
+<price>6350</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>MONROE 73126</name>
+</offer>
+<offer id="110679729" available="false">
+<price>7063</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>MONROE 72931</name>
+</offer>
+<offer id="110679740" available="true">
+<price>3500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>MONROE 37394</name>
+</offer>
+<offer id="110679762" available="false">
+<price>7063</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>MONROE 72930</name>
+</offer>
+<offer id="110679765" available="true">
+<price>1000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MONROE 902115</name>
+</offer>
+<offer id="110679791" available="true">
+<price>7600</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68194316AC</name>
+</offer>
+<offer id="110679810" available="false">
+<price>7838</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 68194317AC</name>
+</offer>
+<offer id="110679835" available="false">
+<price>16388</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 68298330AE</name>
+</offer>
+<offer id="110679838" available="false">
+<price>1538</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>BOSCH 0221504048</name>
+</offer>
+<offer id="110680056" available="true">
+<price>1675</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 5047440AC</name>
+</offer>
+<offer id="110699326" available="true">
+<price>7475</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 5047901AC</name>
+</offer>
+<offer id="110699560" available="true">
+<price>7600</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 5048045AB</name>
+</offer>
+<offer id="110757439" available="true">
+<price>23150</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CLOYES 90511S</name>
+</offer>
+<offer id="110757687" available="true">
+<price>2488</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>DAYCO 5060805</name>
+</offer>
+<offer id="110758024" available="false">
+<price>4325</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 5149141AF</name>
+</offer>
+<offer id="110778492" available="false">
+<price>1000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 56029398</name>
+</offer>
+<offer id="110778513" available="true">
+<price>6050</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68080819AC</name>
+</offer>
+<offer id="110778521" available="true">
+<price>2850</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68334877AA</name>
+</offer>
+<offer id="110778524" available="true">
+<price>1663</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>STANDARD PC748</name>
+</offer>
+<offer id="110778526" available="true">
+<price>1438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>STANDARD PC950T</name>
+</offer>
+<offer id="110778536" available="true">
+<price>1775</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>5</stock_quantity>
+<name>STANDARD PC980</name>
+</offer>
+<offer id="110778875" available="true">
+<price>363</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>7</stock_quantity>
+<name>CHRYSLER 6509564AA</name>
+</offer>
+<offer id="110778883" available="true">
+<price>1188</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>DORMAN 9023036</name>
+</offer>
+<offer id="110781657" available="false">
+<price>3088</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>DORMAN 9023036XD</name>
+</offer>
+<offer id="110782683" available="false">
+<price>3200</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>DORMAN 9023102HP</name>
+</offer>
+<offer id="110782743" available="false">
+<price>5100</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 52028898AJ</name>
+</offer>
+<offer id="110845208" available="true">
+<price>4988</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68136754AA</name>
+</offer>
+<offer id="110845268" available="false">
+<price>1425</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>SKP SK121227</name>
+</offer>
+<offer id="110845600" available="true">
+<price>3325</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 53021335AE</name>
+</offer>
+<offer id="110845770" available="true">
+<price>1738</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>7</stock_quantity>
+<name>CHRYSLER 68245707AD</name>
+</offer>
+<offer id="110845858" available="true">
+<price>1300</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>CHRYSLER 68333854AA</name>
+</offer>
+<offer id="110847558" available="true">
+<price>2013</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>STANDARD CP646</name>
+</offer>
+<offer id="110847691" available="true">
+<price>2188</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>MAHLE VS50914</name>
+</offer>
+<offer id="110847825" available="false">
+<price>363</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 4627590AA</name>
+</offer>
+<offer id="110848070" available="false">
+<price>16875</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>CHRYSLER 68349631AA</name>
+</offer>
+<offer id="110849913" available="false">
+<price>1688</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>BOSCH 0221504046</name>
+</offer>
+<offer id="110852220" available="true">
+<price>3263</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>ANCHOR 3308</name>
+</offer>
+<offer id="110904195" available="true">
+<price>8075</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>ANCHOR 3379</name>
+</offer>
+<offer id="110904196" available="true">
+<price>6225</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>ANCHOR 3380</name>
+</offer>
+<offer id="110904199" available="false">
+<price>4150</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>ANCHOR 3580</name>
+</offer>
+<offer id="110904200" available="false">
+<price>2000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>FEL-PRO ES73046</name>
+</offer>
+<offer id="110904202" available="false">
+<price>3563</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>FOUR SEASONS 86340</name>
+</offer>
+<offer id="110904203" available="false">
+<price>2350</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>WAGNER ZD1734</name>
+</offer>
+<offer id="110904204" available="true">
+<price>3025</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>WAGNER ZX1270A</name>
+</offer>
+<offer id="110904206" available="true">
+<price>3438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>WAGNER ZX1405</name>
+</offer>
+<offer id="110904207" available="true">
+<price>2250</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>DELPHI TC8017</name>
+</offer>
+<offer id="110904208" available="false">
+<price>4988</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>DORMAN 594405</name>
+</offer>
+<offer id="110904210" available="true">
+<price>12588</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>GSP NCV82002</name>
+</offer>
+<offer id="110904223" available="false">
+<price>5000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>0</stock_quantity>
+<name>MOPAR 68218951AC</name>
+</offer>
+<offer id="rec06DXDOTYQrM5sl" available="true">
+<price>19475</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68377850AA</name>
+</offer>
+<offer id="rec0V6wHs4pPoGJzd" available="true">
+<price>35625</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>MOPAR 68661146AA</name>
+</offer>
+<offer id="rec1GLtJfuAOlShPg" available="true">
+<price>3200</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>POWER STOP 171298</name>
+</offer>
+<offer id="rec240YLZCaRp5jpG" available="true">
+<price>2050</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Fel-pro VS50906R</name>
+</offer>
+<offer id="rec2pJCNvM5mKR977" available="true">
+<price>3675</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 5114179AB</name>
+</offer>
+<offer id="rec4EnxIkJJ3GUtrw" available="true">
+<price>2375</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>STANDARD VVT750</name>
+</offer>
+<offer id="rec4j1LL7iBrj4CUN" available="true">
+<price>2125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68249136AA</name>
+</offer>
+<offer id="rec57dGaN7JHVO90q" available="true">
+<price>538</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>WIX WA9891</name>
+</offer>
+<offer id="rec5GueN1hLAWHBZO" available="true">
+<price>2138</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>POWER STOP B986</name>
+</offer>
+<offer id="rec5S37iGjp5T9vbj" available="true">
+<price>3975</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>DORMAN 926235</name>
+</offer>
+<offer id="rec6ULOT1d9R4GXfh" available="true">
+<price>17813</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>MOPAR 68596478AA</name>
+</offer>
+<offer id="rec74UsYiyZN1P8z1" available="true">
+<price>10450</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>MOOG 513456</name>
+</offer>
+<offer id="rec7zKF7gvRwUwszy" available="true">
+<price>3913</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 5047788AD</name>
+</offer>
+<offer id="rec8fDIxIrzce7X04" available="true">
+<price>6113</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Chrysler 68543859AA</name>
+</offer>
+<offer id="rec9JkmWw6dxUO30C" available="true">
+<price>963</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>FRAM CA12371</name>
+</offer>
+<offer id="rec9UUFm0tvoCmjRz" available="true">
+<price>8075</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>ANCHOR 3378</name>
+</offer>
+<offer id="recADGZYgn9gaHd4r" available="true">
+<price>2313</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MOOG K750573</name>
+</offer>
+<offer id="recBpQUrc1vTYojbC" available="true">
+<price>3438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68088017AF</name>
+</offer>
+<offer id="recCYOOmMjBW2YhzN" available="true">
+<price>14838</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Chrysler 68577842AE</name>
+</offer>
+<offer id="recCZOGaeQ4UeXQKo" available="true">
+<price>8750</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>CHRYSLER 5047389AC</name>
+</offer>
+<offer id="recEjHZEv12FJgOVd" available="true">
+<price>1900</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>DORMAN 911481</name>
+</offer>
+<offer id="recEjipnGjoMWQ7Lp" available="true">
+<price>15475</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>CHRYSLER 68252670AP</name>
+</offer>
+<offer id="recFFZi96FPkPudgz" available="true">
+<price>700</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>FVP P9049</name>
+</offer>
+<offer id="recFbfDaPoxApAsTj" available="true">
+<price>688</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>BOSCH F026400653</name>
+</offer>
+<offer id="recHBr47MZu13evLj" available="true">
+<price>2788</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>Chrysler 5149167AF</name>
+</offer>
+<offer id="recHbx9Pqx07ozAjU" available="true">
+<price>10625</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Trakmotive CH8255</name>
+</offer>
+<offer id="recJYUOnxhcNmTfru" available="true">
+<price>7125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>GATES 44020</name>
+</offer>
+<offer id="recJxTXfvsQFi2yXj" available="true">
+<price>15200</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Chrysler 68298329AC</name>
+</offer>
+<offer id="recKVlQJtuMl0VDNa" available="true">
+<price>4513</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 4893926AH</name>
+</offer>
+<offer id="recKWm2iHemoB2R6K" available="true">
+<price>5413</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>MONROE 911304</name>
+</offer>
+<offer id="recKp5Sh59dD8tgjQ" available="true">
+<price>825</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>BOSCH C3899WS</name>
+</offer>
+<offer id="recLJXmwSiUNItBmV" available="true">
+<price>588</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>FVP P9926</name>
+</offer>
+<offer id="recLU34VQnNZvGtjm" available="true">
+<price>5575</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>Chrysler 53022298AB</name>
+</offer>
+<offer id="recLfxnDoIb4ypc2y" available="true">
+<price>1425</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>WIX WA11195</name>
+</offer>
+<offer id="recNMkuXynAlkSqoG" available="true">
+<price>1713</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>24</stock_quantity>
+<name>CHRYSLER 68228480AA</name>
+</offer>
+<offer id="recPljf2ZCD2QMKXI" available="true">
+<price>2688</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>GATES EMH918</name>
+</offer>
+<offer id="recQq0FFbfwypl8Gg" available="true">
+<price>1113</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>8</stock_quantity>
+<name>CHRYSLER 5047063AA</name>
+</offer>
+<offer id="recRLXdPiRAjGkGku" available="true">
+<price>1000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>12</stock_quantity>
+<name>CHRYSLER 4893805AB</name>
+</offer>
+<offer id="recReDmXfHK9VXzPL" available="true">
+<price>1713</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>Chrysler 68433354AA</name>
+</offer>
+<offer id="recVqXtLvCibaM2cM" available="true">
+<price>2500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>POWER STOP 171053</name>
+</offer>
+<offer id="recWaw5MspSLiHjcz" available="true">
+<price>588</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 4861968AA</name>
+</offer>
+<offer id="recWwTV7XdoBvhhAe" available="true">
+<price>3438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68088018AF</name>
+</offer>
+<offer id="recXSPmXgjqCKhG1G" available="true">
+<price>2488</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>Standard LDP15</name>
+</offer>
+<offer id="recYRxnGQ10lGJN8n" available="true">
+<price>2488</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>STANDARD LDP14</name>
+</offer>
+<offer id="recYYSqHWwZh06ngR" available="true">
+<price>14600</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>Chrysler 68311109AC</name>
+</offer>
+<offer id="recZaNWBBVDEEuvqp" available="true">
+<price>2850</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>POWER STOP 171057</name>
+</offer>
+<offer id="recZt1rBDw0E4FVAr" available="true">
+<price>2850</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>DORMAN 9023114</name>
+</offer>
+<offer id="recbkrxM6QbntXR7M" available="true">
+<price>8075</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>Chrysler 68526147AA</name>
+</offer>
+<offer id="reccxCjkb55AcblXe" available="true">
+<price>1538</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>SKP SES800972</name>
+</offer>
+<offer id="recdzPYrNebnOCNHX" available="true">
+<price>3500</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>5</stock_quantity>
+<name>POWER STOP 171058</name>
+</offer>
+<offer id="rece9kMSxABnBFTih" available="true">
+<price>7438</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CSF 10954</name>
+</offer>
+<offer id="recg974WCPTdL0vXR" available="true">
+<price>763</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>6</stock_quantity>
+<name>FVP P0937</name>
+</offer>
+<offer id="recgPmRQA5XbgjFI2" available="true">
+<price>1538</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>8</stock_quantity>
+<name>CHRYSLER 5184455AJ</name>
+</offer>
+<offer id="rechwhvbFbXRl6tuf" available="true">
+<price>3088</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>POWER STOP 171056</name>
+</offer>
+<offer id="reci5owtZQN5noQc6" available="true">
+<price>45125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68661147AC</name>
+</offer>
+<offer id="recioq87tmDj0VgH6" available="true">
+<price>2488</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Chrysler 68376815AA</name>
+</offer>
+<offer id="reciqGngLYfUmMB53" available="true">
+<price>1175</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>7</stock_quantity>
+<name>CHRYSLER 4893804AB</name>
+</offer>
+<offer id="recjCEunREInmgFSz" available="true">
+<price>2013</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>MOOG K750579</name>
+</offer>
+<offer id="reckDckRfdomkMjbD" available="true">
+<price>1000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>5</stock_quantity>
+<name>CHRYSLER 5184454AE</name>
+</offer>
+<offer id="reckGVFswKumhyz4M" available="true">
+<price>713</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>FVP P0096</name>
+</offer>
+<offer id="reckq7wJ81hcbMsbA" available="true">
+<price>1750</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>PENNZOIL 550040856</name>
+</offer>
+<offer id="reckt0uhXiAp3K5FH" available="true">
+<price>1363</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>WIX WA11196</name>
+</offer>
+<offer id="recnf24v9I297fdFk" available="true">
+<price>963</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Chrysler 68191356AB</name>
+</offer>
+<offer id="recng1qMouHt1LvN4" available="true">
+<price>713</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>6</stock_quantity>
+<name>CHRYSLER 4892339AB</name>
+</offer>
+<offer id="recnuBIuWiIz0uzO5" available="true">
+<price>2850</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>Standard V470</name>
+</offer>
+<offer id="reco11hxkIPH73qJX" available="true">
+<price>16000</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68544611AG</name>
+</offer>
+<offer id="reco728aoyS4EGutG" available="true">
+<price>575</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>FVP P0337</name>
+</offer>
+<offer id="recoKLC5cASULppXf" available="true">
+<price>1425</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>SKP SEV800987</name>
+</offer>
+<offer id="recoldG9x1Qj8PmsW" available="true">
+<price>813</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>FVP P9756</name>
+</offer>
+<offer id="recpBrKcS2LBNTAIC" available="true">
+<price>3363</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>CHRYSLER 5169313AA</name>
+</offer>
+<offer id="recpplFpkUjK4kLs3" available="true">
+<price>675</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>5</stock_quantity>
+<name>WIX PXA10096</name>
+</offer>
+<offer id="recq6FPNft1Ny8zIY" available="true">
+<price>2013</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>3</stock_quantity>
+<name>MOOG K750578</name>
+</offer>
+<offer id="recqGUg5LdzHnsZBt" available="true">
+<price>6763</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>ANCHOR 3495</name>
+</offer>
+<offer id="recqIF5DA7kc5lwFn" available="true">
+<price>950</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>6</stock_quantity>
+<name>TYC 800161C</name>
+</offer>
+<offer id="recqQxLwXOMbPklNd" available="true">
+<price>925</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>BOSCH 5435WS</name>
+</offer>
+<offer id="recqSqEiGSzPqoizz" available="true">
+<price>1538</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>SKP SES800973</name>
+</offer>
+<offer id="recqo6ob8YFujSAG5" available="true">
+<price>5225</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68240438AA</name>
+</offer>
+<offer id="recsBQFkFkeMM8qlf" available="true">
+<price>7125</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 5281825AA</name>
+</offer>
+<offer id="recsg7WtRrx85cRkd" available="true">
+<price>3563</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>POWER STOP 171901</name>
+</offer>
+<offer id="rectqOEVelR6jowBb" available="true">
+<price>3613</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>CHRYSLER 68079375AC</name>
+</offer>
+<offer id="recu8wBEBJCheFKK5" available="true">
+<price>675</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>8</stock_quantity>
+<name>TYC 800184C</name>
+</offer>
+<offer id="recuQc2nUkO4yGMbI" available="true">
+<price>3088</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>STANDARD VVT359</name>
+</offer>
+<offer id="recupbQuQ3iL8fNuS" available="true">
+<price>3563</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>Chrysler 68188889AG</name>
+</offer>
+<offer id="recvCNrwiKXWyyp10" available="true">
+<price>3563</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>POWER STOP 171589</name>
+</offer>
+<offer id="recvOnpGUII8yxAuU" available="true">
+<price>5938</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>Chrysler 4861963AB</name>
+</offer>
+<offer id="recvvM4412rYpSMZy" available="true">
+<price>8900</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>4</stock_quantity>
+<name>Chrysler 68298927AA</name>
+</offer>
+<offer id="recwLVic4QbyfwC2s" available="true">
+<price>15200</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>1</stock_quantity>
+<name>CHRYSLER 68270565AB</name>
+</offer>
+<offer id="recxUcM0ouZMHlXyS" available="true">
+<price>16950</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>Chrysler 68480071AC</name>
+</offer>
+<offer id="recyS3udzxbizKcbp" available="true">
+<price>2850</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>POWER STOP 171596</name>
+</offer>
+<offer id="reczBf8bYVKEGXLQg" available="true">
+<price>763</price>
+<currencyId>UAH</currencyId>
+<categoryId>1</categoryId>
+<stock_quantity>2</stock_quantity>
+<name>FVP F4313</name>
+</offer>
+</offers>
+</shop>
+</yml_catalog>
