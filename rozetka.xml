@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Тільки ціни й залишки для автооновлення в Pricecreator. Генерує generate_rozetka.py -->
-<yml_catalog date="2026-12-13 22:26">
+<yml_catalog date="2026-12-15 09:45">
 <shop>
 <name>Mopar Market</name>
 <company>ФОП Цимбалюк Валентин Ігорович</company>
@@ -981,11 +981,11 @@
 <stock_quantity>0</stock_quantity>
 <name>SKP SK121227</name>
 </offer>
-<offer id="110845600" available="true">
+<offer id="110845600" available="false">
 <price>3325</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>CHRYSLER 53021335AE</name>
 </offer>
 <offer id="110845770" available="true">
@@ -1006,7 +1006,7 @@
 <price>2013</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <name>STANDARD CP646</name>
 </offer>
 <offer id="110847691" available="true">
