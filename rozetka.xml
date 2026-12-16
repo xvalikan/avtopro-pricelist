@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Тільки ціни й залишки для автооновлення в Pricecreator. Генерує generate_rozetka.py -->
-<yml_catalog date="2026-12-15 09:45">
+<yml_catalog date="2026-12-16 05:46">
 <shop>
 <name>Mopar Market</name>
 <company>ФОП Цимбалюк Валентин Ігорович</company>
@@ -323,11 +323,11 @@
 <stock_quantity>2</stock_quantity>
 <name>MOOG EV801494</name>
 </offer>
-<offer id="105638908" available="true">
+<offer id="105638908" available="false">
 <price>6650</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>TIMKEN HA590419</name>
 </offer>
 <offer id="105638926" available="true">
