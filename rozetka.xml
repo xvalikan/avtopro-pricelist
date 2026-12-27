@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Тільки ціни й залишки для автооновлення в Pricecreator. Генерує generate_rozetka.py -->
-<yml_catalog date="2026-12-24 01:10">
+<yml_catalog date="2026-12-27 22:46">
 <shop>
 <name>Mopar Market</name>
 <company>ФОП Цимбалюк Валентин Ігорович</company>
@@ -411,7 +411,7 @@
 <price>2613</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <name>STANDARD V500</name>
 </offer>
 <offer id="107345312" available="true">
